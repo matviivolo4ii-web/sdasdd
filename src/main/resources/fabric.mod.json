@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "shpakvisuals",
+  "version": "${version}",
+  "name": "Shpak Visuals",
+  "description": "Візуальні модулі: Fullbright, FPS, координати, зум. Налаштовується з Nexora Launcher.",
+  "authors": ["Shpak"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.shpak.visuals.ShpakVisuals"]
+  },
+  "mixins": ["shpakvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${mc}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
